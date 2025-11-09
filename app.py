@@ -7,6 +7,6 @@ app = FastAPI()
 items = []
 
 
-@app.get("/")
-def read_root():
-    return {"Hello": "World"}
+@app.get("/{name}")
+def read_root(name: str) -> Union[str, dict]:
+    return {"Hello": name}
