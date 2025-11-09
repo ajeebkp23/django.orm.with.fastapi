@@ -1,0 +1,2 @@
+Django==5.2.8
+fastapi[standard]==0.121.1
